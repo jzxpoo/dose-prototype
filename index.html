@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dose – Medicine Reminder Prototype</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💊</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="phone" id="phone">
+  <main id="screens">
+    <section class="screen on" id="home" aria-label="Home"></section>
+    <section class="screen" id="meds" aria-label="My medicines"></section>
+    <section class="screen" id="detail" aria-label="Medicine detail"></section>
+    <section class="screen" id="done" aria-label="Confirmation"></section>
+    <section class="screen" id="settings" aria-label="Settings"></section>
+    <section class="screen" id="help" aria-label="Help"></section>
+  </main>
+  <nav class="tabs" id="tabs" aria-label="Main navigation"></nav>
+  <div class="sheet-bg" id="sheetbg" role="dialog" aria-modal="true"><div class="sheet" id="sheet"></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<aside class="notes" id="notes" aria-label="HCI notes"></aside>
+
+<script src="script.js"></script>
+</body>
+</html>
